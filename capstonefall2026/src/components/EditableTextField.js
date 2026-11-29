@@ -6,10 +6,12 @@ export default function EditableTextField({ label, value, onSave }) {
   const [draft, setDraft] = useState("");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
 
   function openEditor() {
     setDraft(value);
     setError("");
+    setSuccess("");
     dialog.current.showModal();
   }
 
@@ -21,6 +23,7 @@ export default function EditableTextField({ label, value, onSave }) {
 
     try {
       await onSave(draft);
+      setSuccess("Changes saved successfully.");
       dialog.current?.close();
     } catch {
       setError("Could not save your changes. Please try again.");
@@ -35,6 +38,11 @@ export default function EditableTextField({ label, value, onSave }) {
       <strong>{label}</strong>
       <p className="editable-text-value">{value}</p>
       <button type="button" onClick={openEditor} aria-label={`Edit ${label}`}>Edit</button>
+      {success && (
+        <span role="status"  style={{ marginLeft: "10px", color: "#166534" }}>
+         ✓ {success}
+        </span>
+      )}
 
       <dialog ref={dialog} aria-label={`Edit ${label}`}
         onCancel={event => { if (saving) event.preventDefault(); }}>

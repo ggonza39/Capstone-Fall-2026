@@ -44,6 +44,14 @@ export default function ParagraphEditor() {
                         value={paragraph.content}
                         onSave={async (newContent) => {
                             await updateParagraph(paragraph.id, PageType.Landing, newContent);
+
+                            setLandingParagraphs (prev =>
+                              prev.map(item =>
+                                item.id === paragraph.id
+                                  ? { ...item, content: newContent }
+                                  : item
+                              )
+                            );
                         }
                     }/>
                 )
@@ -59,6 +67,14 @@ export default function ParagraphEditor() {
                         value={paragraph.content}
                         onSave={async (newContent) => {
                             await updateParagraph(paragraph.id, PageType.WantToHelp, newContent);
+
+                            setWantToHelpParagraphs(prev =>
+                              prev.map(item =>
+                                item.id === paragraph.id
+                                  ? { ...item, content: newContent }
+                                  : item
+                              )
+                            );
                         }
                     }/>
                 )
