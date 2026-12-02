@@ -19,4 +19,3 @@ export const impactComponentParagraphs = [
         content: "Through technology education, volunteers, donations, and community partnerships, TechSmart helps older adults build digital skills, gain confidence, and stay connected." 
     }
 ];
-

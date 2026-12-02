@@ -32,6 +32,19 @@ export async function getWorkshopsByZip(zipCode, eventType) {
     };
 }
 
+export async function getAllWorkshops() {
+    const data = await apiRequest(`/allWorkshops`, "GET");
+    return data.workshops;
+}
+
+// Replaces the entire workshop.
+// Will be used on admin page by first loading the existing workshop fields,
+// and then saving will overwrite any changed fields by replacing the whole workshop.
+export async function updateWorkshopById(workshopId, newWorkshop) {
+    const data = await apiRequest(`/workshops/${workshopId}`, "PUT", newWorkshop);
+    return data.updatedWorkshop;
+}
+
 export async function getWorkshopById(workshopId) {
     const data = await apiRequest(`/workshops/${workshopId}`, "GET");
 
@@ -45,4 +58,14 @@ export async function getWorkshopById(workshopId) {
  */
 export async function registerForWorkshop(workshopId, registration) {
     return apiRequest(`/workshops/${workshopId}/registrations`, "POST", registration);
+}
+
+/**
+ * Creates a workshop in the sandbox environment (PBI-15). 
+ * 
+ * Sends workshop information through the shared API client.
+ * This operation must not modify production workshop records.
+ */
+export async function createWorkshop(workshopData) {
+    return apiRequest("/workshops", "POST", workshopData);
 }
