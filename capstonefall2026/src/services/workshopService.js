@@ -42,7 +42,7 @@ export async function getAllWorkshops() {
 // and then saving will overwrite any changed fields by replacing the whole workshop.
 export async function updateWorkshopById(workshopId, newWorkshop) {
     const data = await apiRequest(`/workshops/${workshopId}`, "PUT", newWorkshop);
-    return data.workshop;
+    return data.updatedWorkshop;
 }
 
 export async function getWorkshopById(workshopId) {
