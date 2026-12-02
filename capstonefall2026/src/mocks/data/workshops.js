@@ -14,6 +14,7 @@ export const workshops = [
         dateTime: "2026-10-04T10:00:00-04:00",
         location: "Marietta Senior Center, 123 Main St, Marietta, GA",
         roomNumber: "Room 2",
+        address: "123 Main St, Marietta, GA",
         instructorName: "John Carter",
         accessibilityFeatures: ["Wheelchair accessible", "Large-print handouts"],
         seatAvailability: 8,
@@ -23,6 +24,7 @@ export const workshops = [
         title: "Staying Safe Online: Spotting Scams",
         dateTime: "2026-10-11T13:30:00-04:00",
         location: "Atlanta Community Library, 456 Peachtree St, Atlanta, GA",
+        address: "456 Peachtree St, Atlanta, GA",
         roomNumber: "Meeting Room B",
         instructorName: "Priya Nandakumar",
         accessibilityFeatures: ["Wheelchair accessible", "Hearing loop available"],
@@ -33,6 +35,7 @@ export const workshops = [
         title: "Video Calling with Family (Virtual Session)",
         dateTime: "2026-10-18T11:00:00-04:00",
         location: "Online",
+        address: "Online",
         roomNumber: "N/A",
         instructorName: "David Lee",
         accessibilityFeatures: ["Live captioning available"],
@@ -69,6 +72,8 @@ export const workshopSummaries = [
 function toSummaryBase(workshop) {
     const [date, time] = workshop.dateTime.split("T");
     return {
+        location: workshop.location,
+        dateTime: workshop.dateTime,
         id: workshop.id,
         title: workshop.title,
         date,
