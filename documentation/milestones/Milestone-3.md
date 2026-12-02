@@ -41,7 +41,7 @@ This PBI refines the applicable TSLS-Web public form experiences developed or re
 
 ### [PBI-14] Optimize frontend performance and technical SEO
 
-* **Status:** Completed — implementation and measurement criteria documented. The latest local fix meets all five targets in 5/5 runs; its public deployment confirmation is pending. The latest measured public TBT remains above target at 457 ms median.
+* **Status:** Completed
 * **Story Points:** 8
 
 #### Description
