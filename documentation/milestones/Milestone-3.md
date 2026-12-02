@@ -2,7 +2,7 @@
 
 **Target Completion Date:** December 4, 2026  
 **Total Points:** 21 Story Points  
-**Progress:** 2 of 3 PBIs Completed (16 / 21 Points)
+**Progress:** 3 of 3 PBIs Completed (21 / 21 Points)
 
 ---
 
@@ -61,7 +61,7 @@ This PBI performs final frontend performance and technical SEO optimization for 
 
 ### [PBI-15] Implement and validate lightweight sandbox administration interface
 
-* **Status:** In progress
+* **Status:** Completed
 * **Story Points:** 5
 
 #### Description
@@ -72,7 +72,7 @@ This PBI implements the lightweight sandbox administration interface defined wit
 - [x] **Sandbox Access Control:** Restrict direct access to the administration view using the sandbox access mechanism selected for the project demonstration. Clearly document that this mechanism is for sandbox/testing purposes and is not production authentication or role-based access control.
 - [x] **Workshop Listing:** Display the representative workshop records available to the sandbox administration interface so an administrator can identify and select an existing workshop for management.
 - [x] **Create Workshop:** Provide an administrative form that allows a user to create a new sandbox workshop record using the workshop information required by the implemented public workshop experience. Validate required information before accepting the sandbox operation.
-- [ ] **Edit Workshop:** Allow an existing sandbox workshop record to be selected and its applicable information updated. After the operation succeeds, display the updated information in the administration interface.
+- [x] **Edit Workshop:** Allow an existing sandbox workshop record to be selected and its applicable information updated. After the operation succeeds, display the updated information in the administration interface.
 - [x] **Administrative Action Feedback:** Provide clear success and error feedback for applicable workshop administration actions so the administrator can determine whether the requested sandbox operation succeeded or failed.
 - [x] **Selected Informational Content:** If informational or community-impact content is included in the final approved administration scope, provide an administrative method for updating that identified content. Do not expand this criterion into general website content management.
 - [x] **Sandbox Data Boundary:** Perform administrative data operations using the project's sandbox, mock, local, or equivalent demonstration mechanism. The interface must not depend on a production database or imply that sandbox changes are being persisted to production systems.
