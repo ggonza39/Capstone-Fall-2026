@@ -28,7 +28,6 @@ export default function WorkshopEditor() {
 
               if (!ignore) {
                 setAllWorkshops(response);
-                
               }
           }
           
@@ -39,16 +38,11 @@ export default function WorkshopEditor() {
           };
       }, []);
 
-
+  
     async function handleSave(id, newWorkshop) {
         await updateWorkshopById(id, newWorkshop);
-
-        setAllWorkshops((previous) =>
-            previous.map((workshop) =>
-            workshop.id === id ? { ...workshop, ...newWorkshop } : workshop
-            )
-        );
-    }
+        setAllWorkshops((previous) => previous.map((ws) => ws.id === id ? {...ws, ...newWorkshop} : ws));
+     }
 
       return (
         <div style={{
@@ -56,7 +50,7 @@ export default function WorkshopEditor() {
             maxHeight: '800px'
         }}>
             
-             {!allWorkshops || allWorkshops === null ? "No workshops to edit." : allWorkshops.map((workshop) => (
+             {!allWorkshops?.length ? "No workshops to edit." : allWorkshops.map((workshop) => (
                  <Grid key={workshop.id} size={{ xs: 12, md: 6 }}>
                     <Card variant="outlined" sx={{ height: "100%" }}>
                          <CardContent>
@@ -66,9 +60,8 @@ export default function WorkshopEditor() {
                             {/* Location */}
                             <Stack direction="row" spacing={1}>
                               <LocationOnIcon color="primary" aria-hidden="true" />
-                                <Typography>{workshop.address}</Typography>
+                                <Typography>{workshop.location}</Typography>
                             </Stack>
-
                                                     {/* Date */}
                                                     <Stack direction="row" spacing={1}>
                                                         <CalendarMonthIcon color="primary" aria-hidden="true" />
@@ -97,7 +90,8 @@ export default function WorkshopEditor() {
                         key={workshop.id}
                         fields={[
                             { name: "title", label: "Title", required: true },
-                            { name: "location", label: "Location", required: true},
+                            { name: "location", label: "Location", required: true}, 
+                            { name: "address" , label: "Address (optional)", type: "text" }, // When backend is developed, make this dependent on Location in db schema (AddressKey).
                             { name: "dateTime", label: "Date & Time", required: true, type: "datetime-local"},
                             { name: "roomNumber", label: "Room Number", required: true },
                             { name: "instructorName", label: "Instructor Name", required: true },
@@ -106,7 +100,11 @@ export default function WorkshopEditor() {
                         ]}
                         onLoad={async () => await getWorkshopById(workshop.id)}
                         onSave={async(newWorkshop) => {
-                            return await handleSave(workshop.id, newWorkshop);
+                            const [date, time] = newWorkshop.dateTime.split("T");
+                            newWorkshop.date = date;
+                            newWorkshop.time = time ? time.slice(0, 5) : "";
+                            var savedWorkshop = await handleSave(workshop.id, newWorkshop);
+                            return savedWorkshop;
                         }
                     }/>
                      </CardContent>

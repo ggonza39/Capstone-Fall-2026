@@ -88,9 +88,9 @@ export default function EditableForm({ label, fields, values = {}, id, onLoad, o
       return [name, value === "" ? null : Number(value)];
     }
 
-    if (name === "dateTime") {
-       return [name, value ? new Date(value).toISOString() : null];
-    }
+    // if (name === "dateTime") {
+    //    return [name, value ? new Date(value).toISOString() : null];
+    // }
 
     return [name, value];
   })
