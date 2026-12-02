@@ -4,7 +4,7 @@
 https://capstone-fall-2026.vercel.app/
 
 ## Team Name
-- Tech Smart Web Team
+- Tech Smart Web Team 
 
 ## Team Roster & Roles
 - **Team Lead & Project Coordinator**
