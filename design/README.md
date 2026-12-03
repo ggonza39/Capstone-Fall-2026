@@ -64,7 +64,7 @@ This folder houses all user interface prototypes, design assets, information arc
 - Pain points:
   - He needs transparency and the ability to offer his trust to a non-profit; he doesn’t know the equivalent value of what a certain amount of donations could produce (i.e. one iPhone? Three training sessions?)
   - He wants to quickly find out what his company can offer without searching through too much information.
-  - Wants to answer the questions: What can we contribute? What will our contribution accomplish? How can our employees volunteer? What other resources can we provide? Who do we contact? [ChatGPT]
+  - Wants to answer the questions: What can we contribute? What will our contribution accomplish? How can our employees volunteer? What other resources can we provide? Who do we contact?
 <hr>
 
 **5. Patricia - Donor**
@@ -72,7 +72,7 @@ This folder houses all user interface prototypes, design assets, information arc
 - Bio/story: Patricia is married with 3 kids. She works hard at home lesson planning for her job and also enjoys taking care of her family. She is enthusiastic about helping kids learn and loves the classroom. While she doesn’t have expertise teaching older adults technology skills, she is interested in donating toward such a cause.
 - Goals:
   - Wants to contribute financially toward helping elderly learn skills
-  - Understand how her donation will make a tangible difference for older adults [ChatGPT]
+  - Understand how her donation will make a tangible difference for older adults 
 - Pain Points:
   - She doesn’t know where her money would be going towards when donating (i.e. is it distributed to where it’s needed most, or does she have a choice?)
   - She would like to set up recurring donations so that she doesn’t have to browse the website regularly.
@@ -122,7 +122,7 @@ Preview:
 
 #### Improvements:
 	1. If we add login feature, system will already have all their information. Will be able to skip the contact form step every time. This may be good for recurring volunteers as well. (Note: a login/sign-up page would take 1 extra week of work, with design, API contract, and implementation included ... better as a stretch goal).
-	2. Additional suggestion by ChatGPT: add a confirmation message to show that the user's form has been submitted.
+	2. Add a confirmation message to show that the user's form has been submitted.
 
 <hr>
 

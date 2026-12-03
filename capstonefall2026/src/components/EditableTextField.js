@@ -1,6 +1,5 @@
 import React, { useRef, useState } from "react";
 
-// This file was entirely generated using ChatGPT
 export default function EditableTextField({ label, value, onSave }) {
   const dialog = useRef(null);
   const [draft, setDraft] = useState("");

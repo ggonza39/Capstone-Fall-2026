@@ -1,5 +1,4 @@
 // Article followed: https://medium.com/@irbaye/setting-up-express-from-scratch-a-step-by-step-guide-cbc142213089
-// Also, ChatGPT was used to help with boilerplate code and the first API method (POST volunteer-inquiries)
 import express from "express";
 import { pathToFileURL } from "node:url";
 import { workshops, workshopSummaries } from "./data/workshops.js";

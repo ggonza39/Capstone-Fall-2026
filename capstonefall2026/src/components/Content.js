@@ -1,5 +1,4 @@
 function Content({ id, fromParagraphs, fallbackContent }) {
-  // This component was generated using ChatGPT
   if (fromParagraphs == null) {
     return fallbackContent;
   }

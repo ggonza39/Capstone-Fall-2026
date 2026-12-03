@@ -20,7 +20,6 @@ import PageType from "../mocks/pageTypeEnum";
  *
  */
 function WantToHelp() {
-      // This useState and useEffect code block was generated using ChatGPT assistance.
       const [paragraphs, setParagraphs] = useState([]);
   
       useEffect(() => {

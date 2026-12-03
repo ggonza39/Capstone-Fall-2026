@@ -468,7 +468,6 @@ http.post("/api/workshops", async ({ request }) => {
 
   // Informational Content Updates (Milestone 3)
   // GetParagraphs method
-  // ChatGPT was used for assistance in creating this method: getting pageType, Object.values and response object structure.
   http.get("/api/v1/paragraphs/:pageType", async ({ params }) => {
     await delay(300); 
 
