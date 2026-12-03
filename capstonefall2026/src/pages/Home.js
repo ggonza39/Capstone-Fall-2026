@@ -41,7 +41,6 @@ function Home() {
         navigate(`/need-help?zip=${zipCode}`);
     };
 
-    // This useState and useEffect code block was generated using ChatGPT assistance.
     const [paragraphs, setParagraphs] = useState([]);
 
     useEffect(() => {

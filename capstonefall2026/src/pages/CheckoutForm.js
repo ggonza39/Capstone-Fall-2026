@@ -24,7 +24,6 @@ function getDonorFieldError(name, value) {
   return '';
 }
 
-// This was developed using ChatGPT (entered prompt given by Stripe website)
 export function CheckoutForm() {
   const stripe = useStripe();
   const elements = useElements();
@@ -125,7 +124,6 @@ export function CheckoutForm() {
     }
   };
 
-  // ChatGPT fix: cannot put a form inside of a Box with component=form
   // 10/24/2026: Replaced with div
   return (
     <Box

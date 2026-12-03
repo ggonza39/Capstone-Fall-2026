@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import PageType from "../mocks/pageTypeEnum";
 
 export default function ParagraphEditor() {
-     // This useState and useEffect code block was generated using ChatGPT assistance.
+
       const [landingParagraphs, setLandingParagraphs] = useState([]);
       const [wantToHelpParagraphs, setWantToHelpParagraphs] = useState([]);
   
@@ -29,7 +29,6 @@ export default function ParagraphEditor() {
           };
       }, []);
 
-      // Used ChatGPT help for onSave section and map usage
       return (
         <div className="main">
             <style>{styles}</style>
