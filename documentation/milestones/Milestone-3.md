@@ -12,7 +12,7 @@ Prepare the TSLS-Web application for final release and project handover by build
 
 | PBI # | Title | Points | Status |
 | :--- | :--- | :---: | :---: |
-| **PBI 13** | Refine public forms and validate production integration boundaries | 8 | Comppleted |
+| **PBI 13** | Refine public forms and validate production integration boundaries | 8 | Completed |
 | **PBI 14** | Optimize frontend performance and technical SEO | 8 | Completed |
 | **PBI 15** | Implement and validate lightweight sandbox administration interface | 5 | Completed |
 
